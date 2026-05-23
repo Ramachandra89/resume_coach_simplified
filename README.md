@@ -38,8 +38,8 @@ A lightweight Streamlit app that uses Nebius LLM to analyze resumes, suggest imp
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/resume-coach-ai.git
-   cd resume-coach-ai
+   git clone https://github.com/Ramachandra89/resume_coach_simplified.git
+   cd resume_coach_simplified
    ```
 
 2. **Create virtual environment**
